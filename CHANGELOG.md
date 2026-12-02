@@ -8,6 +8,11 @@ in `custom_components/tvhub/manifest.json` and `tvhub_addon/config.yaml`, and pu
 
 ## [Unreleased]
 
+## [0.9.4] - 2026-12-02
+
+### Added
+- Volume control on the "Now on TV" card (TVs without live video, such as LG webOS): the bar is now a slider you can drag or click to set the exact level, with mute, − and + buttons next to it. TVs that cannot set an absolute level (Android / Fire TV) keep the slider disabled and the buttons still work.
+
 ## [0.9.3] - 2026-11-15
 
 ### Changed
